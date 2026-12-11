@@ -66,7 +66,7 @@ Public repositories here should point to real code, technical writing or curated
 ## Daily AI Insight
 
 <!-- DAILY-INSIGHT-START -->
-> _"A/B test your prompts. Trust your eval, not your taste."_
+> _"Most 'AI transformations' are data cleanups in a trench coat."_
 <!-- DAILY-INSIGHT-END -->
 
 ---
