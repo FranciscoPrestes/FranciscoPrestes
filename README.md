@@ -66,7 +66,7 @@ Public repositories here should point to real code, technical writing or curated
 ## Daily AI Insight
 
 <!-- DAILY-INSIGHT-START -->
-> _"MoE models are not cheaper, they are just sparser. Math doesn't lie."_
+> _"Attention is all you need — but context is what makes it useful."_
 <!-- DAILY-INSIGHT-END -->
 
 ---
